@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon.png">
+  <title>Gnomon</title>
+</head>
+<body>
+  <main>
+    <h1>Essai des capteurs</h1>
+    <p id="mode"></p>
+
+    <section>
+      <button id="gps">Lire ma position</button>
+      <pre id="gps-out">En attente</pre>
+    </section>
+    <section>
+      <button id="compass">Activer la boussole</button>
+      <pre id="compass-out">En attente</pre>
+    </section>
+    <section>
+      <button id="camera">Ouvrir la caméra</button>
+      <video id="video" playsinline muted autoplay hidden></video>
+      <pre id="camera-out">En attente</pre>
+    </section>
+    <section>
+      <button id="clock">Comparer l’horloge</button>
+      <pre id="clock-out">En attente</pre>
+    </section>
+  </main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

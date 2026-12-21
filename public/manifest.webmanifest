@@ -1,0 +1,9 @@
+{
+  "name": "Gnomon",
+  "short_name": "Gnomon",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101a21",
+  "theme_color": "#101a21",
+  "icons": [{ "src": "./icon.png", "sizes": "512x512", "type": "image/png" }]
+}

@@ -1,0 +1,9 @@
+:root { color-scheme: light dark; --bg:#eef0ee; --ink:#17232b; --line:#b9c1bf; --brass:#8a6414; }
+@media (prefers-color-scheme: dark) { :root { --bg:#101a21; --ink:#e8ebe8; --line:#34444e; --brass:#d9ad4e; } }
+body { margin:0; background:var(--bg); color:var(--ink); font:1.05rem/1.5 system-ui, sans-serif; }
+main { max-width:34rem; margin:auto; padding:calc(1rem + env(safe-area-inset-top)) 1rem calc(2rem + env(safe-area-inset-bottom)); }
+h1 { font:600 1.8rem/1.2 Georgia, serif; }
+section { border-top:1px solid var(--line); padding:1rem 0; }
+button { font:inherit; padding:.7rem 1rem; border:2px solid var(--brass); border-radius:.4rem; background:none; color:var(--ink); }
+pre { font:inherit; white-space:pre-wrap; font-variant-numeric:tabular-nums; }
+video { display:block; width:100%; margin-top:1rem; }
