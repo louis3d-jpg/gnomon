@@ -9,7 +9,7 @@ Envie de la modifier ou de la partager ? Avec plaisir, à deux conditions :
 1. prévenir l’auteur, en ouvrant une « Issue » sur ce dépôt : https://github.com/louis3d-jpg/gnomon/issues
 2. prier pour la paix dans le monde
 
-L’application est fournie sans aucune garantie, mais bon pour ce que vousen ferez, ce n'est pas si grave.
+L’application est fournie sans aucune garantie, mais bon pour ce que vous en ferez, ce n'est pas si grave.
 
 ---
 
