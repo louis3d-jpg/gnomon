@@ -14,7 +14,7 @@ function series(terms: number[][][], tau: number): number {
 export interface Sun {
   /** Degrés. */
   ra: number; dec: number;
-  /** Heure solaire vraie moins temps moyen, en minutes. */
+  /** Convention française : temps moyen moins temps vrai, en minutes (positive le 1er janvier). */
   eot: number;
   /** Temps sidéral apparent de Greenwich, degrés. */
   gast: number;
@@ -50,7 +50,7 @@ export function sun(date: Date): Sun {
 
   const L0 = 280.4664567 + 360007.6982779 * tau + 0.03032028 * tau * tau;
   const e = mod(L0 - 0.0057183 - ra + dPsi * Math.cos(eps) + 180, 360) - 180;
-  return { ra, dec, eot: e * 4, gast, distance: R };
+  return { ra, dec, eot: -e * 4, gast, distance: R };
 }
 
 /** Angle horaire en degrés, de -180 à 180, positif après midi. Longitude positive vers l'est. */

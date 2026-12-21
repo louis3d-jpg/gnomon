@@ -7,3 +7,10 @@ section { border-top:1px solid var(--line); padding:1rem 0; }
 button { font:inherit; padding:.7rem 1rem; border:2px solid var(--brass); border-radius:.4rem; background:none; color:var(--ink); }
 pre { font:inherit; white-space:pre-wrap; font-variant-numeric:tabular-nums; }
 video { display:block; width:100%; margin-top:1rem; }
+h1 { margin:.5rem 0 0; font-size:1.2rem; }
+#solar { margin:0 0 1rem; font:600 clamp(3rem,17vw,5rem)/1.1 Georgia, serif; color:var(--brass); font-variant-numeric:tabular-nums; }
+dl { display:grid; grid-template-columns:1fr auto; margin:0 0 1rem; }
+dt, dd { margin:0; padding:.35rem 0; border-top:1px solid var(--line); }
+dd { text-align:right; padding-left:1rem; font-variant-numeric:tabular-nums; }
+label { display:block; margin:.6rem 0; }
+input:not([type=checkbox]) { font:inherit; display:block; box-sizing:border-box; width:100%; padding:.5rem; }

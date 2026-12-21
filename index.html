@@ -11,25 +11,22 @@
 </head>
 <body>
   <main>
-    <h1>Essai des capteurs</h1>
-    <p id="mode"></p>
+    <p id="when"></p>
+    <h1>Heure solaire vraie</h1>
+    <p id="solar">--:--:--</p>
+    <dl id="values"></dl>
 
     <section>
-      <button id="gps">Lire ma position</button>
-      <pre id="gps-out">En attente</pre>
+      <label>Autre date et heure <input type="datetime-local" id="date"></label>
+      <button id="now">Revenir à maintenant</button>
+      <label><input type="checkbox" id="standard"> Lever et coucher standard (bord supérieur et réfraction)</label>
     </section>
     <section>
-      <button id="compass">Activer la boussole</button>
-      <pre id="compass-out">En attente</pre>
-    </section>
-    <section>
-      <button id="camera">Ouvrir la caméra</button>
-      <video id="video" playsinline muted autoplay hidden></video>
-      <pre id="camera-out">En attente</pre>
-    </section>
-    <section>
-      <button id="clock">Comparer l’horloge</button>
-      <pre id="clock-out">En attente</pre>
+      <button id="gps">Utiliser ma position</button>
+      <label>Latitude <input id="lat" inputmode="text"></label>
+      <label>Longitude <input id="lon" inputmode="text"></label>
+      <button id="save">Appliquer</button>
+      <p id="status" role="status">Choisissez une position pour voir les calculs.</p>
     </section>
   </main>
   <script type="module" src="/src/main.ts"></script>

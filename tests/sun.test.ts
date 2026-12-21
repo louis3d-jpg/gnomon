@@ -36,3 +36,9 @@ describe('régions polaires', () => {
     expect([winter.sunrise, winter.daylight]).toEqual([null, 0]);
   });
 });
+
+it('équation du temps à la française : positive le 1er janvier', () => {
+  const eot = position(new Date('2027-01-01T12:00Z'), 0, 0).eot;
+  expect(eot).toBeGreaterThan(3);
+  expect(eot).toBeLessThan(4);
+});
